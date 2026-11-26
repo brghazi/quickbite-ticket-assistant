@@ -1,0 +1,101 @@
+id,ticket,expected_category,split
+TCK-1001,"My combo meal arrived, but the garlic dip and sprite can are missing from the bag.",Missing_Items,development
+TCK-1002,I ordered three tacos and only two were inside the sealed wrapper.,Missing_Items,development
+TCK-1003,The restaurant forgot to include the extra cheese sauce I paid $2 for.,Missing_Items,development
+TCK-1004,"No cutlery, napkins, or side salad came with my pasta order #3041.",Missing_Items,development
+TCK-1005,Half of our family platter is missing—where are the chicken strips?,Missing_Items,development
+TCK-1006,I paid for two iced lattes and the rider only handed me one cup.,Missing_Items,development
+TCK-1007,The dessert brownie listed on my receipt wasn't packed in the delivery.,Missing_Items,development
+TCK-1008,Only the main curry arrived; the two butter naans were left behind.,Missing_Items,development
+TCK-1009,My order #7719 is missing the kids' apple juice and small fries.,Missing_Items,eval
+TCK-1010,"I received the burger box, but the onion rings on the side are nowhere to be found.",Missing_Items,eval
+TCK-1011,My order has been stuck on 'Preparing' for over an hour now.,Late_Delivery,development
+TCK-1012,The ETA keeps jumping by 10 minutes every time I check the tracker.,Late_Delivery,development
+TCK-1013,It's been 80 minutes since checkout and no rider has been assigned yet.,Late_Delivery,development
+TCK-1014,Why is my lunch taking two hours to arrive from a restaurant 2 km away?,Late_Delivery,development
+TCK-1015,The rider picked up my food 45 minutes ago and seems stuck at one intersection.,Late_Delivery,development
+TCK-1016,My dinner is 50 minutes late and I have to leave for work soon.,Late_Delivery,development
+TCK-1017,"Order #5510 was supposed to arrive at 7:15 PM, and it's now 8:10 PM.",Late_Delivery,development
+TCK-1018,Tracking shows the courier is delivering three other orders before mine.,Late_Delivery,development
+TCK-1019,Still waiting on my breakfast order placed 65 minutes ago.,Late_Delivery,eval
+TCK-1020,The delivery time passed half an hour ago with zero status updates.,Late_Delivery,eval
+TCK-1021,I ordered beef biryani and received paneer tikka instead.,Wrong_Order,development
+TCK-1022,The bag has someone else's name on the receipt—this isn't my food.,Wrong_Order,development
+TCK-1023,I asked for a vegan poke bowl and got a salmon sushi platter.,Wrong_Order,development
+TCK-1024,Completely wrong pizza! I ordered pepperoni and got pineapple and ham.,Wrong_Order,development
+TCK-1025,The restaurant sent iced coffee instead of the hot matcha latte I ordered.,Wrong_Order,development
+TCK-1026,"This bag contains spicy wings, whereas I ordered grilled chicken wraps.",Wrong_Order,development
+TCK-1027,Wrong order delivered for #9023; I'm allergic to peanuts in this dish.,Wrong_Order,development
+TCK-1028,I ordered diet soda and regular sugary cola was sent instead.,Wrong_Order,development
+TCK-1029,"The receipt on the box says Sarah, my name is Alex and my food is missing.",Wrong_Order,eval
+TCK-1030,Sent me a medium steak instead of the fish and chips on my invoice.,Wrong_Order,eval
+TCK-1031,The soup lid popped open in transit and soaked all the bread rolls.,Food_Quality,development
+TCK-1032,"My fries arrived ice cold, limp, and completely inedible.",Food_Quality,development
+TCK-1033,The pizza box was tilted vertically so all the cheese slid to one side.,Food_Quality,development
+TCK-1034,The chicken burger patty is pink and undercooked in the middle.,Food_Quality,development
+TCK-1035,My milkshake melted completely into warm liquid before arriving.,Food_Quality,development
+TCK-1036,The cake I ordered for a birthday arrived smashed upside down.,Food_Quality,development
+TCK-1037,Packaging was torn open and the curry spilled all over the outer bag.,Food_Quality,development
+TCK-1038,"The sushi rolls smell off and look warm, not fresh at all.",Food_Quality,development
+TCK-1039,Everything arrived cold as if it sat on a counter for an hour.,Food_Quality,eval
+TCK-1040,The drink cup leaked inside the paper bag and ruined the sandwich wrapper.,Food_Quality,eval
+TCK-1041,My credit card was billed twice for the exact same order #6120.,Refund_Billing,development
+TCK-1042,I cancelled within 30 seconds three days ago and still haven't got my refund.,Refund_Billing,development
+TCK-1043,Why was I charged a $6 surge fee that wasn't shown at checkout?,Refund_Billing,development
+TCK-1044,The final charge on my bank statement is $12 higher than the app receipt.,Refund_Billing,development
+TCK-1045,Please refund the missing item from yesterday; support closed my chat early.,Refund_Billing,development
+TCK-1046,My wallet balance was deducted even though the order failed to go through.,Refund_Billing,development
+TCK-1047,I was billed for a membership renewal I cancelled last month.,Refund_Billing,development
+TCK-1048,Duplicate transaction appeared on my statement for last night's dinner.,Refund_Billing,development
+TCK-1049,Where is the partial refund promised for my spilled soup order?,Refund_Billing,eval
+TCK-1050,You charged me for delivery even though my order qualified for free shipping.,Refund_Billing,eval
+TCK-1051,The SAVE20 discount code says 'not eligible' even though my cart is $35.,Promo_Voucher,development
+TCK-1052,My referral credit disappeared right before I clicked pay.,Promo_Voucher,development
+TCK-1053,Why didn't the free delivery voucher apply to my checkout total?,Promo_Voucher,development
+TCK-1054,I entered the weekend promo code and the app charged full price anyway.,Promo_Voucher,development
+TCK-1055,The birthday voucher you emailed me says 'code expired' today.,Promo_Voucher,development
+TCK-1056,Cannot stack my loyalty points with the student discount code.,Promo_Voucher,development
+TCK-1057,Promo code FIRSTBITE gave an unknown error on my brand new account.,Promo_Voucher,development
+TCK-1058,"I selected a 15% off coupon, yet the discount line shows $0.00.",Promo_Voucher,development
+TCK-1059,The restaurant's 'Buy 1 Get 1' offer charged me for both burgers.,Promo_Voucher,eval
+TCK-1060,My gift card balance wasn't deducted when I applied the voucher.,Promo_Voucher,eval
+TCK-1061,The rider refused to come up to the apartment lobby and yelled at me.,Rider_Behavior,development
+TCK-1062,Courier marked the order as delivered without ever ringing my bell.,Rider_Behavior,development
+TCK-1063,The delivery driver was extremely rude and hung up when I gave directions.,Rider_Behavior,development
+TCK-1064,Rider left my food on the ground in the rain instead of handing it to me.,Rider_Behavior,development
+TCK-1065,The courier demanded extra cash tip at the door even though I paid online.,Rider_Behavior,development
+TCK-1066,Driver didn't follow drop-off instructions and threw the bag over the fence.,Rider_Behavior,development
+TCK-1067,The rider smelled strongly of smoke and the food bag reeks of cigarettes.,Rider_Behavior,development
+TCK-1068,Courier called repeatedly in an aggressive tone because he missed the turn.,Rider_Behavior,development
+TCK-1069,My delivery person handed the bag to a random stranger on the street.,Rider_Behavior,eval
+TCK-1070,Rider refused to wait even two minutes at the security gate.,Rider_Behavior,eval
+TCK-1071,I accidentally selected pickup instead of delivery—please cancel order #4412.,Order_Cancellation,development
+TCK-1072,"Cancel my order right away, I entered my old office address by mistake.",Order_Cancellation,development
+TCK-1073,Why was I charged a $10 cancellation fee when the restaurant hadn't accepted yet?,Order_Cancellation,development
+TCK-1074,I need to cancel my scheduled lunch order for tomorrow morning.,Order_Cancellation,development
+TCK-1075,The cancel button is greyed out even though I placed the order 10 seconds ago.,Order_Cancellation,development
+TCK-1076,Please stop order #3190 immediately; I ordered from the wrong branch.,Order_Cancellation,development
+TCK-1077,"Restaurant called saying they are out of stock, please cancel and void it.",Order_Cancellation,development
+TCK-1078,"I cancelled before prep started, why does the app say non-refundable?",Order_Cancellation,development
+TCK-1079,Help me cancel my duplicate order #8821 placed by accident.,Order_Cancellation,eval
+TCK-1080,Need urgent cancellation on my current order due to a family emergency.,Order_Cancellation,eval
+TCK-1081,I'm not receiving the 6-digit OTP code to sign into my phone number.,Account_Access,development
+TCK-1082,My account says 'temporarily suspended' and I don't know why.,Account_Access,development
+TCK-1083,I changed my phone number and now I'm locked out of my old profile.,Account_Access,development
+TCK-1084,"Every time I try to update my saved home address, it reverts back.",Account_Access,development
+TCK-1085,Password reset link takes me to a blank page and won't let me log in.,Account_Access,development
+TCK-1086,Cannot delete my old expired credit card from my saved payment methods.,Account_Access,development
+TCK-1087,My email address on the account has a typo and I can't verify it.,Account_Access,development
+TCK-1088,Logged out automatically and now 'Continue with Google' fails to authenticate.,Account_Access,development
+TCK-1089,Two-factor authentication SMS arrives 20 minutes late after it expires.,Account_Access,eval
+TCK-1090,I can't change my profile phone number because it says 'already in use'.,Account_Access,eval
+TCK-1091,The app crashes immediately whenever I open the live tracking map.,App_Technical,development
+TCK-1092,Checkout screen freezes on a white spinner after tapping Pay Now.,App_Technical,development
+TCK-1093,GPS pin keeps jumping three blocks away from my actual location.,App_Technical,development
+TCK-1094,Push notifications for order status stopped working after the latest update.,App_Technical,development
+TCK-1095,The menu page won't load images and throws a 504 gateway error.,App_Technical,development
+TCK-1096,Apple Pay button is unresponsive on iOS 18 when checking out.,App_Technical,development
+TCK-1097,Search bar freezes the entire app whenever I type 'sushi'.,App_Technical,development
+TCK-1098,Dark mode makes the checkout totals invisible—black text on black background.,App_Technical,development
+TCK-1099,Cart empties itself every time I switch between restaurants.,App_Technical,eval
+TCK-1100,Live chat support widget fails to load and shows a network timeout.,App_Technical,eval
